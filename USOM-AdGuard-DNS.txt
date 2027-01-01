@@ -4,8 +4,8 @@
 ! Source: Data is obtained from usom.gov.tr
 ! License: Not specified (Publicly available data).
 ! Expires: 7 days (Daily update recommended)
-! Last modified: 01 Jan 2027 17:13 UTC
-! Version: 2027.0101.1713
+! Last modified: 01 Jan 2027 23:26 UTC
+! Version: 2027.0101.2326
 ! Syntax: AdBlock
 ! Number of entries: 18
 !
